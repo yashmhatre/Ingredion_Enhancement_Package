@@ -166,7 +166,7 @@ jobs:
 
       - name: Comment on PR
         if: github.event_name == 'pull_request' && steps.changes.outputs.run == 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: test-results
           message: |
@@ -185,7 +185,7 @@ jobs:
       # suite had run against this commit.
       - name: Comment on PR (suite skipped)
         if: github.event_name == 'pull_request' && steps.changes.outputs.run != 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: test-results
           message: |
